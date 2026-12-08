@@ -1,0 +1,11 @@
+P SSTlsolc  POSIX compatibility library
+P SSTsdl2   Simple DirectMedia Layer 2
+P SSTft2    FreeType 2 font rendering engine
+# Transitive deps the cross linker walks via DT_NEEDED chains of
+# libfreetype.so (SSTft2) and libSDL2.so (SSTsdl2) at link time.
+# After audit Tier 2 dropped -Wl,--allow-shlib-undefined, every
+# walked dep must be explicit in depend so the per-pkg sysroot gets
+# it injected.
+P SSTzlib   zlib compression library (transitive via freetype)
+P SSTlpng   PNG reference library (transitive via freetype)
+P SSTspfb   SPARC framebuffer library (transitive via SDL2 SPARCFB driver)
