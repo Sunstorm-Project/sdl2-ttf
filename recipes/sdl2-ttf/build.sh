@@ -1,7 +1,7 @@
 PKG_CODE="SSTsdttf"
 VERSION="2.24.0"
 URL="https://github.com/libsdl-org/SDL_ttf/releases/download/release-2.24.0/SDL2_ttf-2.24.0.tar.gz"
-SHA256=""
+SHA256="0b2bf1e7b6568adbdbc9bb924643f79d9dedafe061fa1ed687d1d9ac4e453bfd"
 
 build_sdl2_ttf() {
     banner "Building: SDL2_ttf ${VERSION}"
