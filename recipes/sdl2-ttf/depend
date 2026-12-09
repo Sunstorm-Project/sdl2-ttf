@@ -8,4 +8,4 @@ P SSTft2    FreeType 2 font rendering engine
 # it injected.
 P SSTzlib   zlib compression library (transitive via freetype)
 P SSTlpng   PNG reference library (transitive via freetype)
-P SSTspfb   SPARC framebuffer library (transitive via SDL2 SPARCFB driver)
+P SSTsphw   SPARC hardware interfaces
